@@ -1,7 +1,7 @@
 ### Hi, I'm Uyen (Ann)
 Data Science & AI sophomore at Florida International University (FIU) focused on predictive modeling, data analytics, and applied AI systems.
 
-#### Currently Building
+## Currently Building
 - **Quarterly Revenue & AI Strategy Forecaster:** A two-stage pipeline combining XGBoost revenue forecasting with LLM-generated quarterly action plans.
 
 #### Tech Stack
