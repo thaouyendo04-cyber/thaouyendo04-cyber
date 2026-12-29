@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Uyen (Ann) 👋
+Data Science & AI sophomore at Florida International University (FIU) focused on predictive modeling, data analytics, and applied AI systems.
 
-<!--
-**thaouyendo04-cyber/thaouyendo04-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### 🔭 Currently Building
+- **Quarterly Revenue & AI Strategy Forecaster:** A two-stage pipeline combining XGBoost revenue forecasting with LLM-generated quarterly action plans.
 
-Here are some ideas to get you started:
+#### 🛠️ Tech Stack
+- **Languages & Querying:** Python, SQL
+- **Data Science & ML:** Pandas, NumPy, Scikit-Learn, XGBoost, Matplotlib/Seaborn
+- **Applied AI & Deployment:** LLM APIs, Streamlit, Git/GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📫 Connect With Me
+- LinkedIn: linkedin.com/in/uyen-do-b25629385
